@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/themes.xml -->
+<resources>
+    <style name="Theme.HeroesDelAhorro.NoBar" parent="Theme.Material3.DayNight">
+        <!-- Quita la ActionBar del sistema -->
+        <item name="windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+
+        <!-- Opcional: barras transparentes -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Calendario (MaterialDatePicker) BLANCO + CELESTE -->
+    <style name="HeroesDatePickerOverlay" parent="ThemeOverlay.MaterialComponents.MaterialCalendar">
+        <item name="colorSurface">@android:color/white</item>   <!-- fondo blanco -->
+        <item name="colorOnSurface">#0F172A</item>              <!-- texto oscuro -->
+        <item name="colorPrimary">#9FD0FF</item>                <!-- celeste -->
+        <item name="colorSecondary">#9FD0FF</item>
+        <item name="materialCalendarStyle">@style/HeroesCalendarWidget</item>
+    </style>
+
+    <style name="HeroesCalendarWidget" parent="Widget.MaterialComponents.MaterialCalendar">
+        <item name="rangeFillColor">#339FD0FF</item>            <!-- celeste translúcido -->
+    </style>
+
+    <!-- Reloj (MaterialTimePicker) BLANCO + CELESTE -->
+    <style name="HeroesTimePickerOverlay" parent="ThemeOverlay.MaterialComponents.TimePicker">
+        <item name="colorSurface">@android:color/white</item>
+        <item name="colorOnSurface">#0F172A</item>
+        <item name="colorPrimary">#9FD0FF</item>
+        <item name="colorSecondary">#9FD0FF</item>
+    </style>
+
+</resources>

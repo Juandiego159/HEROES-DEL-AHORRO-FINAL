@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "233473239131",
+    "project_id": "heroesfire-76887",
+    "storage_bucket": "heroesfire-76887.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:233473239131:android:e9838dd841a0a96955377e",
+        "android_client_info": {
+          "package_name": "com.example.heroesdelahorro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0rS85RL_9-4k0cG501wiYUn4NrGDhz_4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
